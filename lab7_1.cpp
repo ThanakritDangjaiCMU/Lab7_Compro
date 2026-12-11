@@ -11,14 +11,11 @@ string Goodpass(void) {
   for (int i = 0 ; i < 9 ; i++) {
     if (pass[i] == '7') {
       count++;
+      if (count > 3) {return "Bad password.";}
     }
   }
-  if (count == 3) {
+  if (count < 3) {return "Bad password.";}
     return "Good password.";
-  }
-  else {
-    return "Bad password.";
-  }
 }
 
 int main(){
