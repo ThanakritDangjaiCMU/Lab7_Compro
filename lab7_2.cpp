@@ -2,12 +2,9 @@
 using namespace std;
 
 int main() {
-    int even = 0;
-    int odd = 0;
-    int n;
+    int even = 0,odd = 0,n;
     while (true) {
-        cout << "Enter an integer: ";
-        cin >> n;
+        cout << "Enter an integer: ";cin >> n;
         if (n == 0) {
             break;
         }
@@ -17,7 +14,7 @@ int main() {
             odd++;
         }
     }
-    cout << "#Even numbers = " << even;
+    cout << "#Even numbers = " << even << endl;
     cout << "#Odd numbers = " << odd;
     return 0;
 }
